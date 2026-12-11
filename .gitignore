@@ -3,3 +3,5 @@ __pycache__/
 .vscode/
 exifinator_rename_undo.json
 archive/*.json
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
