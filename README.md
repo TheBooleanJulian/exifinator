@@ -66,6 +66,12 @@ Everything runs on your machine — no account, no cloud. The only thing that to
 | Clipboard | Tkinter (built-in) |
 | Geocoding | geopy (Nominatim / OpenStreetMap) |
 
+## Screenshots
+
+Shown with a demo picture and made-up EXIF data.
+
+![Read tab showing a photo preview beside its camera, lens and exposure data](docs/screenshots/read-tab.png)
+
 ## Quick Start
 
 ```bash
